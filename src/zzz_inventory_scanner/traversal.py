@@ -134,7 +134,13 @@ class Walker:
             col = self.selected[1]
             if col == target:
                 return canvas
+            before = canvas
             canvas, position = self._step(canvas, "right" if target > col else "left")
+            if position[1] == col and _thumb_moved(before, canvas) and _row_difference(before, (row_y, col), canvas, position) < 14:
+                # The game ignored the tap but scrolled the list, sometimes with a delay. Same disc, new height.
+                row_y = position[0]
+                self.evidence.repeated_taps += 1
+                continue
             if abs(position[0] - row_y) > 12 or (position[1] > col) != (target > col):
                 raise ScanError("A sideways step left the row.")
             self.evidence.corrected_steps += abs(position[1] - col) != 1
@@ -143,12 +149,16 @@ class Walker:
     def _down(self, canvas) -> np.ndarray:
         """Move down exactly one row, proving that no row was skipped."""
         came_from = self.selected
-        for _ in range(3):
+        for _ in range(4):
             now, position = self._step(canvas, "down")
             difference = _row_difference(canvas, came_from, now, (position[0] - ROW_PITCH, position[1]))
             if difference < 14:
                 self.evidence.row_checks.append(round(difference, 1))
                 return now
+            if _thumb_moved(canvas, now) and _row_difference(canvas, came_from, now, position) < 14:
+                self.evidence.repeated_taps += 1  # ignored tap, but the list scrolled: still in the old row
+                canvas, came_from = now, position
+                continue
             # Overshot, or a sideways wrap. Go back up until the old row is selected again, then retry.
             self.evidence.corrected_steps += 1
             for _ in range(3):
@@ -161,7 +171,11 @@ class Walker:
         raise ScanError("The controller keeps skipping rows.")
 
     def _to_start(self) -> np.ndarray:
-        canvas, self.selected = self._settled()
+        try:
+            canvas, self.selected = self._settled()
+        except ScanError:
+            # The game shows no selection until a controller is used. Any tap brings it back, wherever that is.
+            canvas, self.selected = self._tap("up")
         for _ in range(MAX_DISCS // COLS + 5):
             if self._at_end(canvas, top=True):
                 break

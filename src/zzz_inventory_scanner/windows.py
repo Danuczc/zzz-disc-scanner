@@ -1,7 +1,8 @@
-"""Window lookup, screen capture and the mouse watch. No process memory, hooks or injected code."""
+"""Window lookup, screen capture and the hand watch. No process memory, hooks or injected code."""
 from __future__ import annotations
 
 import ctypes
+import logging
 import threading
 import time
 import winreg
@@ -12,6 +13,7 @@ from typing import Callable
 import mss
 import numpy as np
 
+log = logging.getLogger("scanner")
 user32 = ctypes.WinDLL("user32", use_last_error=True)
 kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
 
@@ -223,21 +225,42 @@ def cursor() -> tuple[int, int]:
     return point.x, point.y
 
 
-class MouseWatch:
-    """Notices a hand on the mouse. Key presses cannot be used for this: Windows hides them from a normal program
-    while a game running as administrator has focus. A single jump is ignored, since the game may place the cursor."""
+class _LastInput(ctypes.Structure):
+    _fields_ = [("size", wintypes.UINT), ("tick", wintypes.DWORD)]
 
-    def __init__(self, read: Callable[[], tuple[int, int]] = cursor, clock: Callable[[], float] = time.monotonic):
-        self.read, self.clock = read, clock
+
+def last_input() -> int:
+    """When Windows last saw the real mouse or keyboard. A controller, real or virtual, does not count."""
+    info = _LastInput(ctypes.sizeof(_LastInput))
+    user32.GetLastInputInfo(ctypes.byref(info))
+    return info.tick
+
+
+class HandWatch:
+    """Notices a hand on the mouse or keyboard.
+
+    The cursor alone is not enough: the game may hold it in place while a controller is in use. Windows hides key presses
+    from a normal program while a game running as administrator has focus, but it still says when the last input was.
+    A single cursor jump is ignored, since the game may place the cursor. Input that leaves the cursor in place has to be
+    steady, since some mice report tiny movements now and then while they lie still."""
+
+    def __init__(self, read: Callable[[], tuple[int, int]] = cursor, clock: Callable[[], float] = time.monotonic,
+                 touched: Callable[[], int] = last_input):
+        self.read, self.clock, self.touched = read, clock, touched
         self.reset()
 
     def reset(self) -> None:
-        self.last = self.read()
+        self.last, self.tick = self.read(), self.touched()
         self.moves: list[float] = []
+        self.inputs: list[float] = []
 
-    def moved(self) -> bool:
-        now, position = self.clock(), self.read()
+    def noticed(self) -> bool:
+        now, position, tick = self.clock(), self.read(), self.touched()
         distance = abs(position[0] - self.last[0]) + abs(position[1] - self.last[1])
-        self.last = position
         self.moves = [t for t in self.moves if now - t < 1.0] + ([now] if distance > 5 else [])
-        return len(self.moves) >= 3
+        self.inputs = [t for t in self.inputs if now - t < 1.0] + ([now] if tick != self.tick else [])
+        self.last, self.tick = position, tick
+        if len(self.moves) < 3 and len(self.inputs) < 6:
+            return False
+        log.info("hand noticed: %d cursor moves, %d inputs within a second", len(self.moves), len(self.inputs))
+        return True

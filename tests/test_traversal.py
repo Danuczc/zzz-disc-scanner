@@ -118,19 +118,52 @@ def test_empty_grid_is_an_error_not_a_complete_scan():
         walk(Sim([]))
 
 
-def test_mouse_watch_reacts_to_a_hand_but_not_to_one_jump():
-    from zzz_inventory_scanner.windows import MouseWatch
+def test_hand_watch_reacts_to_the_mouse_but_not_to_one_jump():
+    from zzz_inventory_scanner.windows import HandWatch
     position, now = [(0, 0)], [0.0]
-    watch = MouseWatch(lambda: position[0], lambda: now[0])
+    watch = HandWatch(lambda: position[0], lambda: now[0], lambda: 0)
 
     def move(x, y):
         position[0] = (x, y)
         now[0] += 0.07
-        return watch.moved()
+        return watch.noticed()
 
     assert not any(move(0, 0) for _ in range(20))
     assert not move(960, 540) and not any(move(960, 540) for _ in range(20))
     assert [move(960 + 20 * i, 540) for i in range(1, 4)] == [False, False, True]
+
+
+def test_hand_watch_works_while_the_game_holds_the_cursor():
+    from zzz_inventory_scanner.windows import HandWatch
+    now, tick = [0.0], [100]
+    watch = HandWatch(lambda: (960, 540), lambda: now[0], lambda: tick[0])
+
+    def after(events):
+        now[0] += 0.07
+        tick[0] += events
+        return watch.noticed()
+
+    assert not any(after(0) for _ in range(30))
+    assert not after(5) and not any(after(0) for _ in range(20))  # one bump
+    assert not any(after(i % 4 == 0) for i in range(60))  # a mouse at rest that reports a little now and then
+    assert [after(8) for _ in range(6)][-1]
+    watch.reset()
+    assert not after(0)
+
+
+def test_no_selection_at_the_start():
+    sim = Sim(list(range(50)), selected=20)
+    sim.hidden = True
+    assert walk(sim)[0] == list(range(50))
+
+
+@pytest.mark.parametrize("tap", [30, 33, 37, 38, 42, 46, 47, 50, 55])
+def test_list_that_scrolls_by_itself_loses_nothing(tap):
+    """Seen live: the tap after a step into the bottom row was ignored and the list scrolled a row instead."""
+    contents = list(range(90))
+    sim = Sim(contents)
+    sim.scrolls = {tap}
+    assert walk(sim)[0] == contents
 
 
 def test_only_the_dpad_exists():
@@ -181,7 +214,7 @@ def scan_with_pauses(looks, count=40, while_paused=lambda sim: None):
     control.wait = wait
     seen = []
     game = GuardedGame(Window(), control, sim, sim.clock)
-    game.mouse.moved = lambda: False
+    game.hand.noticed = lambda: False
     game.walker = Walker(game, Layout(sim.size), lambda r, c, d: seen.append(content_of(d)), sleep=sim.sleep,
                          clock=game.clock)
     game.walker.walk()

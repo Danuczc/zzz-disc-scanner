@@ -22,7 +22,7 @@ from .ocr import Reader, is_storage_title, parse_count
 from .storage import new_run, write_json
 from .traversal import Evidence, ScanError, Stopped, Walker
 from .validation import ParseError, parse_level, parse_panel
-from .windows import GameLost, GameWindow, MouseWatch
+from .windows import GameLost, GameWindow, HandWatch
 
 log = logging.getLogger("scanner")
 TEST_ROWS = 4
@@ -104,6 +104,7 @@ class Control:
         self.notify = notify
 
     def pause(self, reason: str = "Paused.") -> None:
+        log.info("pause: %s", reason)
         self.resume.clear()
         self.notify(reason)
 
@@ -122,7 +123,7 @@ class GuardedGame:
     def __init__(self, window: GameWindow, control: Control, pad: Gamepad, now: Callable[[], float] = time.monotonic):
         self.window, self.control, self.pad, self.now = window, control, pad, now
         self.paused = 0.0  # seconds
-        self.mouse = MouseWatch()
+        self.hand = HandWatch()
         self.walker: Walker | None = None
 
     def clock(self) -> float:
@@ -133,8 +134,8 @@ class GuardedGame:
         while True:
             if self.control.stop.is_set():
                 raise Stopped
-            if self.control.resume.is_set() and self.mouse.moved():
-                self.control.pause("Paused because the mouse moved. Press Resume or Stop.")
+            if self.control.resume.is_set() and self.hand.noticed():
+                self.control.pause("Paused because you used the mouse or keyboard. Press Resume or Stop.")
             if not self.control.resume.is_set():
                 self._recover()
             try:
@@ -157,7 +158,7 @@ class GuardedGame:
             try:
                 self.window.focus()
                 time.sleep(0.4)
-                self.mouse.reset()
+                self.hand.reset()
                 if not self.walker or not self.walker.selected or self._still_selected():
                     return
                 raise ScanError("The selected disc or scroll position changed while paused. Start a new scan.")

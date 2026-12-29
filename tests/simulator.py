@@ -19,6 +19,8 @@ class Sim:
         self.taps = []
         self.faults = {}  # tap number -> how many moves that tap really makes
         self.dead_from = None
+        self.scrolls = set()  # taps that are ignored, while the list scrolls down a row by itself
+        self.hidden = False  # no selection frame until the first tap
         self.pulse = False
         self._scroll()
         self.offset = self.target
@@ -46,6 +48,10 @@ class Sim:
 
     def tap(self, direction):
         self.taps.append(direction)
+        if len(self.taps) in self.scrolls:
+            self.target = float(np.clip(self.target + ROW_PITCH, 0, self.max_offset))
+            return
+        self.hidden = False
         if self.dead_from is not None and len(self.taps) >= self.dead_from:
             return
         if len(self.taps) == 1:
@@ -95,7 +101,7 @@ class Sim:
             if a < b:
                 img[a:b, x - 50:x + 50] = tile[a - top:b - top]
             cv2.rectangle(img, (x - 55, bar - 6), (x + 55, bar + 6), GOLD, -1)
-            if index == self.selected and not (self.pulse and self.now % 1 < 0.3):
+            if index == self.selected and not self.hidden and not (self.pulse and self.now % 1 < 0.3):
                 cv2.rectangle(img, (x - 62, bar - 111), (x + 62, bar + 13), self._frame_colour(), 6)
         clean = np.zeros_like(img)
         clean[y0:y1, x0:x1] = img[y0:y1, x0:x1]

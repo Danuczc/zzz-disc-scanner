@@ -1,8 +1,15 @@
 # Changelog
 
-## 0.4.0
+## 0.4.1
 
 First public beta.
+
+- Fixed: a scan ended when the game showed no selected disc at the start.
+- Fixed: a scan ended when the game scrolled the list by itself and ignored a button press.
+- Pausing now also notices your hand while the game holds the cursor in place, and the keyboard.
+- Everything from 0.4.0 below.
+
+## 0.4.0
 
 - Reads the game in 13 text languages. Seven of them download a small text model when you choose them.
 - Learns new Drive Disc sets by itself, and asks first when their key is not confirmed yet.

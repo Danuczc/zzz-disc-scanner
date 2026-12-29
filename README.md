@@ -35,7 +35,7 @@ The window needs Microsoft Edge WebView2, which Windows 11 and almost every Wind
 
 With **Only S-rank level 15** switched on, the scan finishes the first row that contains a lower disc and stops there.
 
-**Move the mouse to pause.** The window comes back with **Resume** and **Stop**, and resuming counts down again. Switching to
+**Move the mouse to pause.** Holding a key works too. The window comes back with **Resume** and **Stop**, and resuming counts down again. Switching to
 another window also pauses.
 
 ## Review
