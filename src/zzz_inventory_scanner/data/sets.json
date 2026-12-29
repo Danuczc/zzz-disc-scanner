@@ -1,0 +1,43 @@
+{
+  "game_version": "3.4",
+  "checked": "2026-12-28",
+  "provenance": [
+    "frzyc/genshin-optimizer@07f25c1f180a9ee9abcb307bcaca3bae25ae82f0 libs/zzz/consts/src/disc.ts (30 sets)",
+    "frzyc/genshin-optimizer PR 3366 @d629a3321005e8ad4895fb9f150b07d1bbe9ee8e (adds BloodwingNocturne, MonumentOfTheStar)",
+    "Ch3rryTea/Ch3rryScannerZZZ@f950eff62f27ae43414d61e4d4108977e2a8647d assets/ArtifactInfo.json (same 32 keys)"
+  ],
+  "sets": {
+    "Astral Voice": "AstralVoice",
+    "Bloodwing Nocturne": "BloodwingNocturne",
+    "Branch & Blade Song": "BranchBladeSong",
+    "Bunny in Wonderland": "BunnyInWonderland",
+    "Chaos Jazz": "ChaosJazz",
+    "Chaotic Metal": "ChaoticMetal",
+    "Dawn's Bloom": "DawnsBloom",
+    "Fanged Metal": "FangedMetal",
+    "Feathered Fate": "FeatheredFate",
+    "Freedom Blues": "FreedomBlues",
+    "Hormone Punk": "HormonePunk",
+    "Inferno Metal": "InfernoMetal",
+    "King of the Summit": "KingOfTheSummit",
+    "Monument of the Star": "MonumentOfTheStar",
+    "Moonlight Lullaby": "MoonlightLullaby",
+    "Notes From the Chained": "NotesFromTheChained",
+    "Phaethon's Melody": "PhaethonsMelody",
+    "Polar Metal": "PolarMetal",
+    "Proto Punk": "ProtoPunk",
+    "Puffer Electro": "PufferElectro",
+    "Shadow Harmony": "ShadowHarmony",
+    "Shining Aria": "ShiningAria",
+    "Shockstar Disco": "ShockstarDisco",
+    "Soul Rock": "SoulRock",
+    "Swing Jazz": "SwingJazz",
+    "The Sky Ablaze": "TheSkyAblaze",
+    "Thorned Rose": "ThornedRose",
+    "Thunder Metal": "ThunderMetal",
+    "White Water Ballad": "WhiteWaterBallad",
+    "Woodpecker Electro": "WoodpeckerElectro",
+    "Wuthering Salon": "WutheringSalon",
+    "Yunkui Tales": "YunkuiTales"
+  }
+}

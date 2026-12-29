@@ -1,0 +1,292 @@
+{
+  "provenance": [
+    "frzyc/genshin-optimizer@07f25c1f180a9ee9abcb307bcaca3bae25ae82f0 libs/zzz/consts/src/disc.ts (30 sets)",
+    "frzyc/genshin-optimizer PR 3366 @d629a3321005e8ad4895fb9f150b07d1bbe9ee8e (adds BloodwingNocturne, MonumentOfTheStar)",
+    "Ch3rryTea/Ch3rryScannerZZZ@f950eff62f27ae43414d61e4d4108977e2a8647d assets/ArtifactInfo.json (same 32 keys)"
+  ],
+  "stats": {
+    "hp": {
+      "label": "HP",
+      "percent": false,
+      "sub": {
+        "S": 112,
+        "A": 79,
+        "B": 39
+      },
+      "main": {
+        "S": 2200,
+        "A": 1468,
+        "B": 734
+      }
+    },
+    "atk": {
+      "label": "ATK",
+      "percent": false,
+      "sub": {
+        "S": 19,
+        "A": 15,
+        "B": 7
+      },
+      "main": {
+        "S": 316,
+        "A": 212,
+        "B": 104
+      }
+    },
+    "def": {
+      "label": "DEF",
+      "percent": false,
+      "sub": {
+        "S": 15,
+        "A": 10,
+        "B": 5
+      },
+      "main": {
+        "S": 184,
+        "A": 124,
+        "B": 60
+      }
+    },
+    "hp_": {
+      "label": "HP",
+      "percent": true,
+      "sub": {
+        "S": 3,
+        "A": 2,
+        "B": 1
+      },
+      "main": {
+        "S": 30,
+        "A": 20,
+        "B": 10
+      }
+    },
+    "atk_": {
+      "label": "ATK",
+      "percent": true,
+      "sub": {
+        "S": 3,
+        "A": 2,
+        "B": 1
+      },
+      "main": {
+        "S": 30,
+        "A": 20,
+        "B": 10
+      }
+    },
+    "def_": {
+      "label": "DEF",
+      "percent": true,
+      "sub": {
+        "S": 4.8,
+        "A": 3.2,
+        "B": 1.6
+      },
+      "main": {
+        "S": 48,
+        "A": 32,
+        "B": 16
+      }
+    },
+    "pen": {
+      "label": "PEN",
+      "percent": false,
+      "sub": {
+        "S": 9,
+        "A": 6,
+        "B": 3
+      }
+    },
+    "crit_": {
+      "label": "CRIT Rate",
+      "percent": true,
+      "sub": {
+        "S": 2.4,
+        "A": 1.6,
+        "B": 0.8
+      },
+      "main": {
+        "S": 24,
+        "A": 16,
+        "B": 8
+      }
+    },
+    "crit_dmg_": {
+      "label": "CRIT DMG",
+      "percent": true,
+      "sub": {
+        "S": 4.8,
+        "A": 3.2,
+        "B": 1.6
+      },
+      "main": {
+        "S": 48,
+        "A": 32,
+        "B": 16
+      }
+    },
+    "anomProf": {
+      "label": "Anomaly Proficiency",
+      "percent": false,
+      "sub": {
+        "S": 9,
+        "A": 6,
+        "B": 3
+      },
+      "main": {
+        "S": 92,
+        "A": 60,
+        "B": 32
+      }
+    },
+    "pen_": {
+      "label": "PEN Ratio",
+      "percent": true,
+      "main": {
+        "S": 24,
+        "A": 16,
+        "B": 8
+      }
+    },
+    "anomMas_": {
+      "label": "Anomaly Mastery",
+      "percent": true,
+      "main": {
+        "S": 30,
+        "A": 20,
+        "B": 10
+      }
+    },
+    "impact_": {
+      "label": "Impact",
+      "percent": true,
+      "main": {
+        "S": 18,
+        "A": 12,
+        "B": 6
+      }
+    },
+    "enerRegen_": {
+      "label": "Energy Regen",
+      "percent": true,
+      "main": {
+        "S": 60,
+        "A": 40,
+        "B": 20
+      }
+    },
+    "physical_dmg_": {
+      "label": "Physical DMG Bonus",
+      "percent": true,
+      "main": {
+        "S": 30,
+        "A": 20,
+        "B": 10
+      }
+    },
+    "fire_dmg_": {
+      "label": "Fire DMG Bonus",
+      "percent": true,
+      "main": {
+        "S": 30,
+        "A": 20,
+        "B": 10
+      }
+    },
+    "ice_dmg_": {
+      "label": "Ice DMG Bonus",
+      "percent": true,
+      "main": {
+        "S": 30,
+        "A": 20,
+        "B": 10
+      }
+    },
+    "electric_dmg_": {
+      "label": "Electric DMG Bonus",
+      "percent": true,
+      "main": {
+        "S": 30,
+        "A": 20,
+        "B": 10
+      }
+    },
+    "ether_dmg_": {
+      "label": "Ether DMG Bonus",
+      "percent": true,
+      "main": {
+        "S": 30,
+        "A": 20,
+        "B": 10
+      }
+    },
+    "wind_dmg_": {
+      "label": "Wind DMG Bonus",
+      "percent": true,
+      "main": {
+        "S": 30,
+        "A": 20,
+        "B": 10
+      }
+    }
+  },
+  "slot_main": {
+    "1": [
+      "hp"
+    ],
+    "2": [
+      "atk"
+    ],
+    "3": [
+      "def"
+    ],
+    "4": [
+      "hp_",
+      "atk_",
+      "def_",
+      "crit_",
+      "crit_dmg_",
+      "anomProf"
+    ],
+    "5": [
+      "hp_",
+      "atk_",
+      "def_",
+      "pen_",
+      "physical_dmg_",
+      "fire_dmg_",
+      "ice_dmg_",
+      "electric_dmg_",
+      "ether_dmg_",
+      "wind_dmg_"
+    ],
+    "6": [
+      "hp_",
+      "atk_",
+      "def_",
+      "anomMas_",
+      "impact_",
+      "enerRegen_"
+    ]
+  },
+  "max_level": {
+    "S": 15,
+    "A": 12,
+    "B": 9
+  },
+  "initial_substats": {
+    "S": [
+      3,
+      4
+    ],
+    "A": [
+      2,
+      3
+    ],
+    "B": [
+      1,
+      2
+    ]
+  }
+}

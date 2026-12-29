@@ -1,0 +1,13 @@
+.venv/
+build/
+dist/
+scans/
+profiles/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+settings.json
+design_mockups/
+.claude/
+models/
+new_sets.json

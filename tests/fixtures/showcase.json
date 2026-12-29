@@ -1,0 +1,1118 @@
+{
+ "PlayerInfo": {
+  "ShowcaseDetail": {
+   "AvatarList": [
+    {
+     "Id": 1031,
+     "EquippedList": []
+    },
+    {
+     "Id": 1191,
+     "EquippedList": [
+      {
+       "Slot": 1,
+       "Equipment": {
+        "Id": 31041,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 1,
+          "PropertyValue": 550
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 3,
+          "PropertyValue": 15
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 2,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 2,
+       "Equipment": {
+        "Id": 32542,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 1,
+          "PropertyValue": 79
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 1,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 2,
+          "PropertyValue": 15
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 4,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 1,
+          "PropertyValue": 300
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 3,
+       "Equipment": {
+        "Id": 32543,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 1,
+          "PropertyValue": 46
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 3,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 3,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 2,
+          "PropertyValue": 112
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 4,
+       "Equipment": {
+        "Id": 32544,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 1,
+          "PropertyValue": 1200
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 23203,
+          "PropertyLevel": 1,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 4,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 1,
+          "PropertyValue": 19
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 5,
+       "Equipment": {
+        "Id": 32545,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 31703,
+          "PropertyLevel": 1,
+          "PropertyValue": 750
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 1,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 3,
+          "PropertyValue": 19
+         },
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 3,
+          "PropertyValue": 300
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 6,
+       "Equipment": {
+        "Id": 31046,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 1,
+          "PropertyValue": 750
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 2,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 1,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 3,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "Id": 1221,
+     "EquippedList": [
+      {
+       "Slot": 1,
+       "Equipment": {
+        "Id": 31341,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 1,
+          "PropertyValue": 550
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 2,
+          "PropertyValue": 15
+         },
+         {
+          "PropertyId": 23203,
+          "PropertyLevel": 2,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 2,
+       "Equipment": {
+        "Id": 31342,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 1,
+          "PropertyValue": 79
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 3,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 2,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 3,
+       "Equipment": {
+        "Id": 31843,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 1,
+          "PropertyValue": 46
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 23203,
+          "PropertyLevel": 2,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 3,
+          "PropertyValue": 300
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 4,
+       "Equipment": {
+        "Id": 31844,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 1,
+          "PropertyValue": 23
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 23203,
+          "PropertyLevel": 1,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 3,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 2,
+          "PropertyValue": 112
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 5,
+       "Equipment": {
+        "Id": 31845,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 23103,
+          "PropertyLevel": 1,
+          "PropertyValue": 600
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 1,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 2,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 3,
+          "PropertyValue": 15
+         },
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 2,
+          "PropertyValue": 19
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 6,
+       "Equipment": {
+        "Id": 31846,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 31402,
+          "PropertyLevel": 1,
+          "PropertyValue": 750
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 1,
+          "PropertyValue": 19
+         },
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 4,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "Id": 1091,
+     "EquippedList": [
+      {
+       "Slot": 1,
+       "Equipment": {
+        "Id": 32741,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 1,
+          "PropertyValue": 550
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 3,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 1,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 23203,
+          "PropertyLevel": 3,
+          "PropertyValue": 9
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 2,
+       "Equipment": {
+        "Id": 31042,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 1,
+          "PropertyValue": 79
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 1,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 5,
+          "PropertyValue": 9
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 3,
+       "Equipment": {
+        "Id": 32743,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 1,
+          "PropertyValue": 46
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 1,
+          "PropertyValue": 19
+         },
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 3,
+          "PropertyValue": 112
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 2,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 23203,
+          "PropertyLevel": 2,
+          "PropertyValue": 9
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 4,
+       "Equipment": {
+        "Id": 32744,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 1,
+          "PropertyValue": 600
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 3,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 23203,
+          "PropertyLevel": 2,
+          "PropertyValue": 9
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 5,
+       "Equipment": {
+        "Id": 32745,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 31703,
+          "PropertyLevel": 1,
+          "PropertyValue": 750
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 1,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 3,
+          "PropertyValue": 19
+         },
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 3,
+          "PropertyValue": 480
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 6,
+       "Equipment": {
+        "Id": 31046,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 1,
+          "PropertyValue": 750
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 2,
+          "PropertyValue": 112
+         },
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 4,
+          "PropertyValue": 15
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "Id": 1211,
+     "EquippedList": [
+      {
+       "Slot": 1,
+       "Equipment": {
+        "Id": 31141,
+        "Level": 9,
+        "MainPropertyList": [
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 1,
+          "PropertyValue": 550
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 1,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 1,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 2,
+       "Equipment": {
+        "Id": 31642,
+        "Level": 9,
+        "MainPropertyList": [
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 1,
+          "PropertyValue": 79
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 2,
+          "PropertyValue": 112
+         },
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 1,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 1,
+          "PropertyValue": 240
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 3,
+       "Equipment": {
+        "Id": 31643,
+        "Level": 9,
+        "MainPropertyList": [
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 1,
+          "PropertyValue": 46
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 2,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 1,
+          "PropertyValue": 112
+         },
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 1,
+          "PropertyValue": 300
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 4,
+       "Equipment": {
+        "Id": 31644,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 1,
+          "PropertyValue": 23
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 1,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 23203,
+          "PropertyLevel": 3,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 3,
+          "PropertyValue": 112
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 5,
+       "Equipment": {
+        "Id": 31145,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 23103,
+          "PropertyLevel": 1,
+          "PropertyValue": 600
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 1,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 3,
+          "PropertyValue": 15
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 6,
+       "Equipment": {
+        "Id": 31646,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 30502,
+          "PropertyLevel": 1,
+          "PropertyValue": 1500
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 4,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 2,
+          "PropertyValue": 15
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "Id": 1311,
+     "EquippedList": [
+      {
+       "Slot": 1,
+       "Equipment": {
+        "Id": 31641,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 1,
+          "PropertyValue": 550
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 3,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 23203,
+          "PropertyLevel": 2,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 13102,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 1,
+          "PropertyValue": 480
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 2,
+       "Equipment": {
+        "Id": 32842,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 1,
+          "PropertyValue": 79
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 3,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 2,
+          "PropertyValue": 15
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 3,
+       "Equipment": {
+        "Id": 31643,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 1,
+          "PropertyValue": 46
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 3,
+          "PropertyValue": 19
+         },
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 3,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 1,
+          "PropertyValue": 112
+         },
+         {
+          "PropertyId": 31203,
+          "PropertyLevel": 1,
+          "PropertyValue": 9
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 4,
+       "Equipment": {
+        "Id": 32844,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 1,
+          "PropertyValue": 750
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 11102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 20103,
+          "PropertyLevel": 1,
+          "PropertyValue": 240
+         },
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 3,
+          "PropertyValue": 19
+         },
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 2,
+          "PropertyValue": 112
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 5,
+       "Equipment": {
+        "Id": 32845,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 1,
+          "PropertyValue": 750
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 23203,
+          "PropertyLevel": 2,
+          "PropertyValue": 9
+         },
+         {
+          "PropertyId": 13103,
+          "PropertyLevel": 1,
+          "PropertyValue": 15
+         },
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 3,
+          "PropertyValue": 19
+         }
+        ]
+       }
+      },
+      {
+       "Slot": 6,
+       "Equipment": {
+        "Id": 32846,
+        "Level": 15,
+        "MainPropertyList": [
+         {
+          "PropertyId": 30502,
+          "PropertyLevel": 1,
+          "PropertyValue": 1500
+         }
+        ],
+        "RandomPropertyList": [
+         {
+          "PropertyId": 21103,
+          "PropertyLevel": 2,
+          "PropertyValue": 480
+         },
+         {
+          "PropertyId": 12103,
+          "PropertyLevel": 1,
+          "PropertyValue": 19
+         },
+         {
+          "PropertyId": 12102,
+          "PropertyLevel": 2,
+          "PropertyValue": 300
+         },
+         {
+          "PropertyId": 11103,
+          "PropertyLevel": 3,
+          "PropertyValue": 112
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ttl": 60
+}

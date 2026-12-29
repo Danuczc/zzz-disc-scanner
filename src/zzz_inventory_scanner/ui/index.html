@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' file:; style-src 'self' 'unsafe-inline' file:; font-src 'self' file:; img-src data:">
+<title>ZZZ Drive Disc Scanner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="line">
+    <div class="headline"><h1 id="title">Starting</h1><p id="text" role="status"></p></div>
+    <div class="buttons">
+      <button id="read" data-when="ready">Read selected disc</button>
+      <button id="test" data-when="ready">Test 4 rows</button>
+      <button id="pause" data-when="scan">Pause</button>
+      <button id="stop" data-when="count scan pause">Stop</button>
+      <button id="resume" data-when="pause" class="main">Resume</button>
+      <button id="fae" class="outline" hidden>Import into FAE</button>
+      <button id="scan" data-when="ready" class="main">Scan inventory</button>
+    </div>
+  </div>
+  <div class="line">
+    <strong id="count">0 discs read</strong>
+    <button id="flagged" class="link" hidden></button>
+    <button id="gone" class="link calm" hidden></button>
+    <span id="game" class="muted"></span>
+    <label class="switch">Only S-rank level 15<input id="top-only" type="checkbox" role="switch" checked></label>
+    <button id="history-open" data-when="ready">History</button>
+    <button id="settings-open">Settings</button>
+  </div>
+  <div id="update" class="line notice" hidden><span id="update-text"></span><button id="update-open">Open download page</button><button id="update-close">Not now</button></div>
+  <div id="newset" class="line notice" hidden><span id="newset-text"></span><button id="newset-add" class="main">Add it</button><button id="newset-close">Not now</button></div>
+</header>
+<div class="body">
+  <main>
+    <div id="filters" class="line" role="search">
+      <input id="find" type="search" placeholder="Search discs" aria-label="Search discs">
+      <select id="by-set" aria-label="Set"></select>
+      <select id="by-slot" aria-label="Slot"></select>
+      <select id="by-main" aria-label="Main stat"></select>
+      <select id="by-sub" aria-label="Substat"></select>
+      <button id="by-new" aria-pressed="false" hidden></button>
+      <span id="matches" class="muted" role="status"></span>
+      <button id="clear" aria-label="Clear filters" title="Clear filters" hidden>✕</button>
+    </div>
+    <div id="wall" aria-label="Your discs"></div>
+  </main>
+  <div id="countdown" aria-hidden="true" hidden></div>
+  <aside>
+    <section id="panel" class="card"></section>
+    <section id="settings" class="card" hidden>
+      <div class="line"><h2>Settings</h2><button id="settings-close">Close</button></div>
+      <fieldset id="themes"><legend>Colours</legend></fieldset>
+      <label class="switch row">Sound and notification when a scan ends<input id="alerts" type="checkbox" role="switch"></label>
+      <div class="row"><label class="stack">Game language<select class="language"></select></label></div>
+      <div class="row"><span><strong>Accuracy check</strong><small>Compare with your in-game showcase</small></span><button id="showcase-open">Open</button></div>
+      <label class="switch row">Look for new versions and new sets<input id="updates" type="checkbox" role="switch"></label>
+      <div class="row"><span><strong>Setup check</strong><small>Driver, game and disc storage</small></span><button id="setup-open">Open</button></div>
+      <div class="row"><span><strong>Screen layout</strong><small>Only needed when the game is not 16:9</small></span><button id="calibrate">Calibrate</button></div>
+      <div class="row"><span><strong>Scans</strong><small>One folder for each scan</small></span><button id="folder">Open folder</button></div>
+      <div class="row"><span><strong>FAE file</strong><small>fae_zod.json</small></span><button id="fae-file">Show file</button></div>
+      <div class="row"><span><strong>Old scanner format</strong><small>scan_data.json</small></span><button id="old">Show file</button></div>
+      <div class="row"><span><strong>Keyboard</strong><small>Arrow keys move, Enter corrects, / searches, + and − change a substat's upgrades, Ctrl+Enter saves</small></span></div>
+    </section>
+    <small id="version"></small>
+  </aside>
+</div>
+
+<dialog id="fix" aria-labelledby="fix-title">
+  <form method="dialog">
+    <img id="fix-card" alt="Screenshot of this disc from the game">
+    <div class="fields">
+      <div><h2 id="fix-title">Correct this disc</h2><p class="muted">Change anything that differs from the screenshot.</p></div>
+      <label class="wide">Set<select id="fix-set"></select></label>
+      <label>Slot<select id="fix-slot"></select></label>
+      <label>Rank<select id="fix-rarity"></select></label>
+      <label>Level<select id="fix-level"></select></label>
+      <label class="wide">Main stat<span class="value"><select id="fix-main"></select><output id="fix-main-value"></output></span></label>
+      <fieldset><legend>Substats and upgrades</legend><div id="fix-subs"></div></fieldset>
+      <div id="fix-problems" class="warn" role="alert"></div>
+      <div class="buttons end"><button type="button" id="fix-cancel">Cancel</button><button type="button" id="fix-save" class="main">Save correction</button></div>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="setup" aria-labelledby="setup-title">
+  <h2 id="setup-title">Setup check</h2>
+  <p class="muted">These have to be ready before the first scan.</p>
+  <label class="stack">Language of the game's text<select class="language"></select></label>
+  <div id="checks"></div>
+  <div class="buttons end"><button id="setup-screen">Check disc storage</button><button id="setup-again">Check again</button><button id="setup-close" class="main">Done</button></div>
+</dialog>
+
+<dialog id="history" aria-labelledby="history-title">
+  <div class="line"><div class="headline"><h2 id="history-title">Scan history</h2></div><button id="history-add">Add older scans</button><button id="history-close" class="main">Close</button></div>
+  <div id="scans"></div>
+</dialog>
+
+<dialog id="gone-list" aria-labelledby="gone-title">
+  <div class="line"><div class="headline"><h2 id="gone-title">No longer in your storage</h2><p id="gone-text" class="muted"></p></div><button id="gone-close" class="main">Close</button></div>
+  <div id="gone-discs"></div>
+</dialog>
+
+<dialog id="showcase" aria-labelledby="showcase-title">
+  <h2 id="showcase-title">Accuracy check</h2>
+  <p class="muted">Compares this scan with the discs your showcased agents wear. Your UID is sent to Enka.Network, the site that shows public showcases. In the game, the showcase has to be public.</p>
+  <form id="showcase-form" class="line"><input id="uid" inputmode="numeric" autocomplete="off" placeholder="Your UID" aria-label="Your UID" maxlength="10"><button class="main" id="showcase-go">Compare</button><button type="button" id="showcase-close">Close</button></form>
+  <div id="showcase-result" role="status"></div>
+</dialog>
+
+<dialog id="cal" aria-labelledby="cal-title">
+  <div class="line"><div class="headline"><h2 id="cal-title">Calibrate</h2><p id="cal-help" class="muted"></p></div>
+    <div class="buttons"><button id="cal-reset">Use automatic</button><button id="cal-cancel">Cancel</button><button id="cal-save" class="main">Save</button></div></div>
+  <div id="cal-tabs" class="buttons"></div>
+  <div id="cal-stage"><img id="cal-image" alt="Screenshot of the game" draggable="false"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

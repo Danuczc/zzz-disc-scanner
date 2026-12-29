@@ -1,0 +1,20 @@
+[project]
+name = "zzz-inventory-scanner"
+version = "0.4.0"
+requires-python = ">=3.11"
+dependencies = [
+  "rapidocr-onnxruntime==1.4.4", "onnxruntime==1.32.0", "opencv-python==5.1.0.95", "numpy==2.6.0",
+  "pillow==13.0.0", "mss==10.2.0", "pywebview==6.2.1", "pythonnet==3.2.1",
+]
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "pytest-xdist", "pyinstaller==6.22.3"]
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+zzz_inventory_scanner = ["data/*.json", "ui/*", "bin/*.dll"]
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
